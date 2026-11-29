@@ -144,6 +144,8 @@ def set_text(extra: list[tuple[int, str]]) -> str:
 
 
 def material(p: dict) -> str:
+    if re.search(r"wasserdicht|wasserundurchl", p["title"], re.I):
+        return ""                                   # beschichtete Artikel: keine Materialaussage im Titel
     if "Material: 100 % Baumwolle" in p["tags"]:
         return "100 % Baumwolle"
     m = re.search(r"Material\s*(?:</[^>]+>\s*)*(?:<[^>]+>\s*)*([^<]{3,90})<", p["descriptionHtml"] or "")
