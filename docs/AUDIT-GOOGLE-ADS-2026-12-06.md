@@ -144,3 +144,20 @@ Prüfpunkt 13.12.: Brand-CPC und Impressionsanteil (Ziel CPC ≤ 0,90 €, IS �
 - **7b Budget PMax Biber 450 €:** vom Nutzer gewollt. Beim Speichern verlangt Google „Identität bestätigen“ (Reauth), das kann nur der Nutzer. Stand: weiter 380 €.
 - **Flanell in Shopping Rest DE (30 T):** Label `flanell` 249 Produkte, 1.964 € → 57 Conv. / 4.896 € (ROAS 2,49, CPC 1,14 €); Rest ohne Label 1.869 € → 4.989 € (2,67, CPC 0,85 €). Suchbegriff „flanell bettwäsche“ 129 Klicks / 138 € / 1 Conv.; Größen-Begriffe konvertieren. Stichprobe 100 von 362 Flanell-Varianten: 77 nicht berechtigt (50 nicht auf Lager, 27 ausgeschlossen – Biber-Flanell-Spannbettlaken mit Label `biber`).
 - **Umgesetzt:** neue Ausschlussliste `PMax Biber - Flanell raus` ("flanell", Phrase) an `PMax | Biber | DE`. Folge: Suchen nach „biber flanell spannbettlaken“ laufen dort nicht mehr; die Laken fehlen zugleich in Shopping Rest (Label `biber`) → Label im Zusatzfeed auf `flanell` umstellen.
+
+### Validierung Flanell-Kampagne (06.12.2026)
+
+Shopify-Bestellungen nach UTM, 06.11.–05.12. (first visit; Kosten aus Google):
+
+| Kampagne | Kosten | Shopify-Umsatz | Shop-ROAS | Bestellungen mit Flanell-Artikel |
+|---|---|---|---|---|
+| Brand | 6.039 € | 15.795 € | 2,62 | 94 von 162 |
+| PMax Biber | 8.630 € | 13.042 € | 1,51 | 48 von 158 |
+| PMAX ohne Shopping | 4.278 € | 5.498 € | 1,29 | 33 von 63 |
+| Shopping Rest | 3.923 € | 4.377 € | 1,12 | 26 von 61 |
+| Generic | 924 € | 1.780 € | 1,93 | 6 von 22 |
+
+PMax Biber 7 T: 96 % der Kosten Google-Suche, 3 % Discover. Shopping Rest 7 T Top-100-Begriffe: Marke ≈ 18 % der Kosten.
+Empfehlung: `PMax | Flanell | DE` als Kopie der Biber-PMax (Label flanell, Brand Carve-Out, Textanpassung/URL-Erweiterung aus,
+nur DE/Präsenz), Flanell in Shopping Rest ausschließen, Budget 60 €/Tag aus Shopping Rest, Biber-Flanell-Spannbettlaken im
+Zusatzfeed auf Label flanell. Abbruch nach 14 Tagen, wenn Shop-UTM-ROAS (utm_campaign=pmax-flanell) < 1,4 oder Discover > 20 %.
