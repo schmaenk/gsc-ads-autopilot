@@ -138,3 +138,9 @@ Markennamen nicht als Negative in Search Brand, sondern als **Marken-Ausschluss*
 | 7b | Budget 380 → 450 €: **nicht umgesetzt.** Googles Budget-Simulation: 418 € = +666 € Conv.-Wert/Woche bei +266 € Kosten (Grenz-ROAS 2,5), 475 € = +1.568 € bei +665 € (Grenz-ROAS 2,4). Liegt unter dem Ziel 3,0 und ≈ Shop-UTM 1,1. Erst die Wirkung von 3 (Marke raus) eine Woche ansehen. | offen, Entscheidung Nutzer |
 
 Prüfpunkt 13.12.: Brand-CPC und Impressionsanteil (Ziel CPC ≤ 0,90 €, IS ≥ 85 %), Brand-Kosten/Tag; PMax Biber ROAS ohne Markenbegriffe; danach über Budget 7b entscheiden.
+
+### Nachtrag 06.12.2026: Budget und Flanell
+
+- **7b Budget PMax Biber 450 €:** vom Nutzer gewollt. Beim Speichern verlangt Google „Identität bestätigen“ (Reauth), das kann nur der Nutzer. Stand: weiter 380 €.
+- **Flanell in Shopping Rest DE (30 T):** Label `flanell` 249 Produkte, 1.964 € → 57 Conv. / 4.896 € (ROAS 2,49, CPC 1,14 €); Rest ohne Label 1.869 € → 4.989 € (2,67, CPC 0,85 €). Suchbegriff „flanell bettwäsche“ 129 Klicks / 138 € / 1 Conv.; Größen-Begriffe konvertieren. Stichprobe 100 von 362 Flanell-Varianten: 77 nicht berechtigt (50 nicht auf Lager, 27 ausgeschlossen – Biber-Flanell-Spannbettlaken mit Label `biber`).
+- **Umgesetzt:** neue Ausschlussliste `PMax Biber - Flanell raus` ("flanell", Phrase) an `PMax | Biber | DE`. Folge: Suchen nach „biber flanell spannbettlaken“ laufen dort nicht mehr; die Laken fehlen zugleich in Shopping Rest (Label `biber`) → Label im Zusatzfeed auf `flanell` umstellen.
