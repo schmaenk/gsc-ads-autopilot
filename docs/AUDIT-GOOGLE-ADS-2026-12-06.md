@@ -161,3 +161,26 @@ PMax Biber 7 T: 96 % der Kosten Google-Suche, 3 % Discover. Shopping Rest 7 T To
 Empfehlung: `PMax | Flanell | DE` als Kopie der Biber-PMax (Label flanell, Brand Carve-Out, Textanpassung/URL-Erweiterung aus,
 nur DE/Präsenz), Flanell in Shopping Rest ausschließen, Budget 60 €/Tag aus Shopping Rest, Biber-Flanell-Spannbettlaken im
 Zusatzfeed auf Label flanell. Abbruch nach 14 Tagen, wenn Shop-UTM-ROAS (utm_campaign=pmax-flanell) < 1,4 oder Discover > 20 %.
+
+## Umsetzung „PMax | Flanell | DE“ (06.12.2026, abends)
+
+Angelegt als Kopie von PMax Biber, **pausiert**. Kampagnen-ID 24601539803, Asset-Gruppe 6782052027 „Flanell“.
+
+| Einstellung | Wert |
+|---|---|
+| Produkte | Eintragsgruppe `custom_label_0 = flanell` (249 Einträge), alles andere ausgeschlossen |
+| Budget / Gebot | 60 €/Tag, Conversion-Wert maximieren (wie Biber) |
+| Standort | Deutschland, Präsenz |
+| Asset-Optimierung | Textanpassung aus, Erweiterung der finalen URL aus |
+| URL-Suffix | `utm_source=google&utm_medium=cpc&utm_campaign=pmax-flanell` |
+| Finale URL | /collections/flanell-bettwaesche |
+| Ausschlusslisten | Brand Carve-Out ja; „PMax Biber - Flanell raus“ von der Kopie entfernt |
+| Suchthemen | flanell bettwäsche, flanellbettwäsche, flanell bettwäsche 135x200 / 155x220, melange flanell bettwäsche, flanell bettwäsche hirsch, flanell spannbettlaken, flanell kissenbezug, warme bettwäsche, winterbettwäsche |
+| Texte | 14 Überschriften, 5 lange, 5 Beschreibungen, alle auf Flanell; keine Herkunftsangabe (Tencel-Flanell ist nicht DE), kein „beidseitig angeraut“ |
+
+**Noch offen, bevor die Kampagne startet:**
+1. Bilder: Die 20 Bilder sind noch Biber-Motive aus der Kopie. Gegen Flanell-Bilder tauschen (Shopfotos Melange-Flanell, Hirsch, Uni).
+2. Beim Einschalten gleichzeitig Flanell in Shopping Rest ausschließen (Produktgruppe `flanell` → Ausgeschlossen) und Shopping-Rest-Budget 300 → 240 €. Bewusst noch nicht gemacht, sonst läuft Flanell bis zum Start nirgends.
+3. Zusatzfeed: Biber-Flanell-Spannbettlaken auf Label `flanell`.
+
+**Nebenbefund:** Die Asset-Gruppe von PMax Biber enthält „beidseitig angeraut“ (1 langer Titel, 2 Beschreibungen). Laut Hausregel nur „angeraut“ verwenden.
