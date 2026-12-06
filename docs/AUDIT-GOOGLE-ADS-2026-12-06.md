@@ -1,0 +1,140 @@
+# Google-Ads-Audit biberna.de – 06.12.2026
+
+Konto 483-667-3168. Daten aus der Google-Ads-Oberfläche, nur gelesen. **Im Konto wurde nichts geändert.**
+Zeiträume: 30 T = 06.11.–05.12.2026, Vorperiode = 07.10.–05.11.2026, 7 T = 29.11.–05.12.2026.
+Werte ohne „prognostizierte“ Conversions (Google rechnet mit Prognose 30 T: 82.737 € statt 79.505 €).
+
+Achtung: In den 30 Tagen liegen der Secret Black Friday Sale (22.–30.11.) und der F&F-Sale. Die 7-Tage-Werte
+nach dem Sale sind deshalb der bessere Maßstab für Dezember.
+
+## 1. Executive Summary – die drei größten Hebel
+
+1. **Markenkosten senken (≈ 2.500–3.000 €/Monat).** Brand kostet 2,8-mal so viel wie in der Vorperiode
+   (6.039 € statt 2.139 €), der CPC stieg von 0,81 € auf 1,25 € (7 T: 1,43 €). Der Impressionsanteil liegt schon
+   bei 94 %. Das Mehrgeld kauft also kaum Reichweite, nur teurere Klicks. Dazu laufen Markensuchen in beiden PMax
+   (Biber: ≈ 35 % der Suchkosten der Top-100-Begriffe sind „biberna …“) und schönen dort den ROAS.
+2. **Wachstum nur in PMax Biber.** Einzige Kampagne, die bei verdoppeltem Spend ihren ROAS hielt
+   (3,32 → 3,21, 7 T 3,20), und sie ist budgetbegrenzt. Generic-Biber-Begriffe ohne Marke tragen dort ROAS ≈ 3,1.
+   Alles andere liegt unter dem Ziel 3,0.
+3. **Mess- und Konto-Hygiene vor dem Peak.** Identitätsbestätigung bis **12.12.** (sonst Anzeigenstopp),
+   „PMAX ohne Shopping“ mit allen Asset-Gruppen durch Richtlinien eingeschränkt, Kontoziele mit Seitenaufruf,
+   Engagement, YouTube-Folgeaufrufen und Anruf-Lead als primär (wirkt auf alle „Conversions maximieren“-Kampagnen).
+
+## 2. Kampagnen-Tabelle
+
+| Kampagne | Budget/Tag | Kosten 30 T | Wert 30 T | ROAS 30 T | ROAS Vorper. | ROAS 7 T | CPA | CPC | Urteil |
+|---|---|---|---|---|---|---|---|---|---|
+| PMax \| Biber \| DE | 380 € (begrenzt) | 8.630 € | 27.682 € | **3,21** | 3,32 | 3,20 | 27,47 € | 0,19 € | **Skalieren** (+20 %, nach Marken-Ausschluss) |
+| Search \| Brand \| DE | 350 € | 6.039 € | 28.467 € | 4,71 | 5,81 | 3,40 | 20,37 € | 1,25 € | **Optimieren** (Kosten deckeln) |
+| PMAX ohne Shopping | 150 € (begrenzt) | 4.278 € | 10.628 € | 2,48 | 1,51 | 2,56 | 39,52 € | 0,28 € | **Optimieren** (Richtlinie, Marke raus, Budget halten) |
+| Shopping \| Rest \| DE | 300 € (begrenzt) | 3.923 € | 10.022 € | 2,55 | – (neu 14.11.) | 2,33 | 31,84 € | 0,98 € | **Optimieren** (Budget nicht erhöhen) |
+| Search \| Generic \| DE | 30 € (begrenzt) | 924 € | 1.595 € | 1,73 | 1,42 | 2,66 | 48,55 € | 0,79 € | **Optimieren / umbauen** |
+| Performance Max-1 | 100 € | 1.853 € | 1.111 € | 0,60 | 2,81 | – | 116,88 € | 0,10 € | Pausiert lassen |
+| Shopping \| Made in Germany \| US | 12 € | 0 € | 0 € | – | – | – | – | – | Pausiert (Entscheidung offen) |
+| **Konto** | 1.210 € | **25.646 €** | **79.505 €** | **3,10** | 3,25 | 2,89 | 29,24 € | 0,29 € | |
+
+Konto 30 T zur Vorperiode: Kosten +84 %, Conversion-Wert +75 %, Conversions 535 → 877, CPA 26,11 → 29,24 €.
+Ø-Ausgabe 855 €/Tag, letzte 7 Tage 1.041 €/Tag.
+
+**Einordnung gegen Shopify:** Google zählt erfahrungsgemäß ≈ 2,2-mal so viel wie Shopify-UTM
+(Bericht 10.11.). Google-ROAS 3,0 ≈ Shop-UTM-ROAS 1,4; Break-even liegt bei ≈ 1,8 auf Shop-Umsatz.
+Das Ziel 3,0–4,0 auf Google-Basis ist also eine Untergrenze, kein Puffer.
+
+**Ausreißer**
+- Budget verbrannt: Performance Max-1 bis zur Pause (1.853 € für ROAS 0,60, Discover-lastig).
+- Budgetbegrenzt: Biber, PMAX ohne Shopping, Shopping Rest, Generic. Nur bei Biber lohnt mehr Budget.
+- Shopping Rest liegt 7 T bei 2,33 trotz tROAS 250 % – Google verfehlt das eigene Ziel; mehr Budget würde das verschlimmern.
+
+## 3. PMax- & Shopping-Analyse
+
+**Struktur:** Biber in eigener PMax (custom_label_0 = biber), Rest in Standard-Shopping, dazu eine feedlose PMax.
+Trennung nach Produktlinie ja, nach Marge nein (Margen-Buckets fehlen, HK liegen in `herstellkosten.json`).
+
+**Marken- vs. generischer Traffic (Suchbegriffe, Top 100, 30 T)**
+
+| Kampagne | Marke Kosten / Wert | ohne Marke Kosten / Wert |
+|---|---|---|
+| PMax Biber | 868 € / 3.492 € (ROAS 4,0) | 1.640 € / 5.042 € (ROAS 3,1) |
+| PMAX ohne Shopping | 104 € / 477 € (4,6) | 263 € / 632 € (2,4) |
+
+Bei Biber kommen ≈ 41 % des Such-Werts aus Markenbegriffen („biberna bettwäsche“, „biberna flanell bettwäsche“,
+„biberna“, „biberna spannbettlaken“). Diese Käufe hätte die Brand-Kampagne (94 % Impressionsanteil) ohnehin geholt.
+
+Gute generische Begriffe in Biber: „biber bettwäsche“ (379 € → 1.266 €), „biber bettwäsche 135x200“,
+„biberbettwäsche 135x200“, „bettwäsche biber 135x200“, „biber bettwäsche kinder“, „biber spannbettlaken“.
+Ohne Kauf: „flanell bettwäsche“ (81 €), „winterbettwäsche“ (37 €), „feinbiber bettwäsche 155x220“ (31 €),
+„biber spannbettlaken 90x200“ (22 €).
+
+**Status-Hinweise:** PMax Biber „Keine Produkte für einige der Standorte“ (AT als Standort, Feedlabel nur DE);
+PMAX ohne Shopping „Alle Asset-Gruppen sind durch Richtlinien eingeschränkt“.
+
+**Asset-Qualität:** in diesem Audit nicht neu geprüft. Stand 21.10.: Lifestyle-Bilder und Titel
+„Familienunternehmen seit 1932“, „Versandkostenfrei bestellen“ tragen; Hochformat bekommt kaum Impressionen.
+
+## 4. Search-Kampagnen
+
+**Brand:** Suchbegriffe sauber (nur Marke und Tippfehler wie „biberina“, „bibema“). Problem ist allein der Preis:
+„Conversions maximieren“ mit 350 €/Tag lässt Google den CPC hochziehen. Verlust an Impressionsanteil durch Rang
+4,8 %, durch Budget 3,6 %.
+
+**Generic:** 71 % Impressionsanteil durch Rang verloren, „Nicht genug relevante Keywords“, 30 €/Tag reichen nicht
+für Lernen. Die Begriffe sind fast alle Biber-Varianten („biber bettwäsche 135x200 warm“, „winterbettwäsche
+feinbiber“, „biber spannbetttücher“) – also Konkurrenz zu PMax Biber im eigenen Konto.
+
+**Negative Keywords (Vorschlag, kontoweite Ausschlussliste, auch für PMax):**
+`erwin müller`, `dobnig`, `hamminkeln` (Werksverkauf wird nicht beworben), `dihatex`.
+In PMax Biber zusätzlich prüfen: `flanell bettwäsche` (Flanell ist nicht im Biber-Label).
+Markennamen nicht als Negative in Search Brand, sondern als **Marken-Ausschluss** in beiden PMax.
+
+**Quality Score:** nicht geprüft (Brand-CTR 38,9 % spricht für hohe Relevanz).
+
+## 5. Tracking & technische Hygiene
+
+- **Kauf:** 1 primäre Aktion, aktiv, in 7/7 Kampagnen → keine Doppelzählung. Gut.
+- **Primär in den Kontozielen, aber kein Kauf:** Anruf-Lead (Überprüfung erforderlich), Engagement (2 Aktionen,
+  Überprüfung erforderlich), Seitenaufruf, Folgeaufrufe auf YouTube (Überprüfung erforderlich). „In den
+  Einkaufswagen“ und „Bezahlvorgang starten“ sind falsch konfiguriert. Brand und Generic bieten auf
+  „Conversions maximieren“ mit Kontostandard-Zielen → sollten auf **kampagnenspezifisches Ziel nur Kauf**.
+- **Geo (Präsenz vs. Interesse), Geräte, Werbezeitplan:** in diesem Durchgang nicht geprüft.
+
+## 6. Quick Wins (innerhalb 24 h, jeweils Klick des Nutzers)
+
+1. **Identitätsbestätigung** des Werbetreibenden abschließen (Frist 12.12.).
+2. **Brand deckeln:** Gebotsstrategie auf „Ziel-Impressionsanteil, oben auf der Seite, 90 %, max. CPC 0,90 €“
+   oder Budget 350 → 200 €/Tag. Erwartung: CPC zurück Richtung 0,80 €, ≈ 80–100 €/Tag weniger bei kaum weniger Käufen.
+3. **Marken-Ausschluss** (Markenliste biberna/Schmänk/Castell) in PMax Biber und PMAX ohne Shopping.
+4. **Kampagnenziel nur Kauf** in Brand und Generic (Einstellungen → Zielvorhaben → kampagnenspezifisch).
+5. **PMAX ohne Shopping:** Richtlinienhinweis der Asset-Gruppen öffnen und beheben (Texte/Bilder).
+6. **Negative Keywords** aus Abschnitt 4 in die kontoweite Liste.
+7. **PMax Biber:** AT als Standort entfernen (kein AT-Feed in der Kampagne) und nach Schritt 3 Budget 380 → 450 €
+   (+20 %). Finanziert aus der Brand-Einsparung, Kontobudget bleibt gleich.
+8. Shopping Rest DE bei 300 € halten; liegt der ROAS 7 T am 13.12. noch unter 2,5 → 200 €.
+
+## 7. Strategische Empfehlungen
+
+- **Rückbau nach Versandschluss 21.12.:** Budgets ab 20.12. auf das Januar-Niveau (700–800 €/Tag), Geschenkbox/
+  Gutscheine bis 24.12. separat bewerten.
+- **Steuern nach DB nach Werbung** (`export_profit.py`), nicht nach Google-ROAS. Shop-UTM-ROAS-Ampel ≥ 1,4.
+- **Margen-Labels im Feed** (custom_label_2 hoch/mittel/niedrig aus `herstellkosten.json`), danach
+  Shopping/PMax nach Marge getrennt mit unterschiedlichem tROAS; Zielbild POAS.
+- **Generic Search umbauen:** entweder auflösen (Biber-Begriffe gehören in PMax Biber) oder auf Exact-Match
+  Größen-Keywords mit manuellem CPC und eigenem Budget ≥ 60 €/Tag.
+- **CSS-Wechsel** prüfen: biberna läuft als einziger Händler über „Google Shopping“-CSS, alle Wettbewerber
+  über CSS-Partner (Klickpreisvorteil bis ≈ 20 %).
+- **Händlerbewertungen** im Shopping sichtbar machen (Wettbewerber zeigen 4,7–4,8 Sterne).
+- **Auslandsmärkte** (AT/CH/US/UK/CA) je Feedlabel in eigene, kleine Kampagnen; US-Shopping erst nach DE-Peak.
+- **Eventtextilien (tec.tex):** keine Kampagne im Konto. Eigenes Konto bzw. Lead-Kampagne (B2B) statt Mischung
+  mit Bettwäsche-Zielen.
+- **Incrementality-Test** (Geo-Holdout) im Januar, wie geplant.
+
+## 8. Umsetzung 06.12.2026 (Go des Nutzers für Quick Wins 2, 3, 6, 7)
+
+| Nr. | Änderung | Stand |
+|---|---|---|
+| 2 | `Search \| Brand \| DE`: Gebote „Conversions maximieren“ → „Angestrebter Anteil an möglichen Impressionen“, oben auf der Suchergebnisseite, 90 %, max. CPC 0,90 €. Budget bleibt 350 €. | erledigt |
+| 3 | Ausschlussliste `Brand Carve-Out` (8 Phrase-Begriffe: biberna, bibarna, biberner, bieberna, castell, schmaenk, schmank, schmänk) zusätzlich an `PMax \| Biber \| DE` und `PMAX ohne Shopping` gehängt (jetzt 3 Kampagnen inkl. pausierter PMax-1). | erledigt |
+| 6 | Kontoweite auszuschließende Keywords (Kontoeinstellungen, gelten für Search, Shopping, PMax): "erwin müller", "erwin mueller", "dobnig", "hamminkeln", "dihatex" (Phrase). | erledigt |
+| 7a | `PMax \| Biber \| DE`: Standort Österreich entfernt, nur noch Deutschland (Standortoption „Präsenz“ war schon gesetzt). | erledigt |
+| 7b | Budget 380 → 450 €: **nicht umgesetzt.** Googles Budget-Simulation: 418 € = +666 € Conv.-Wert/Woche bei +266 € Kosten (Grenz-ROAS 2,5), 475 € = +1.568 € bei +665 € (Grenz-ROAS 2,4). Liegt unter dem Ziel 3,0 und ≈ Shop-UTM 1,1. Erst die Wirkung von 3 (Marke raus) eine Woche ansehen. | offen, Entscheidung Nutzer |
+
+Prüfpunkt 13.12.: Brand-CPC und Impressionsanteil (Ziel CPC ≤ 0,90 €, IS ≥ 85 %), Brand-Kosten/Tag; PMax Biber ROAS ohne Markenbegriffe; danach über Budget 7b entscheiden.
