@@ -228,6 +228,24 @@ Suchthemen:
 
 **Vor dem Start klären (Überschneidungen):**
 1. Dieselben Produkte laufen heute auch in PMax Biber (Label `biber`: Feinbiber-Spannbettlaken, Biber-Betttücher, Feinbiber-Kinderbettwäsche), in Shopping Rest DE (alles ohne `biber`) und in PMax Flanell (Label `flanell`). Beim Start entweder die drei Bereiche in den alten Kampagnen ausschließen (Produkttyp `spannbetttuch`/`betttuch` bzw. die 54 IDs) oder bewusst doppelt laufen lassen.
-2. H4 „Shopping | Laken & Schutz | DE“ (Entwurf, unveröffentlicht) deckt Spannbettlaken ebenfalls ab: nur eine der beiden starten.
+2. H4 „Shopping | Laken & Schutz | DE“ ist verworfen (Nutzerentscheidung 06.12.); Spannbettlaken laufen über die PMax oben, Matratzenschutz über die eigene PMax unten.
 3. Budget 80 €/Tag zusammen, umzuschichten statt obendrauf (Vorschlag: aus Shopping Rest DE 300 → 240 € beim Flanell-Start, weitere 80 € aus Shopping Rest, wenn Spannbettlaken/Betttuch/Kinder dort ausgeschlossen werden).
 
+## Umsetzung „PMax | Matratzenschutz | DE“ (06.12.), H4 verworfen
+
+Nutzerentscheidung: eigene PMax für Matratzenschutz, H4 „Shopping | Laken & Schutz | DE“ verwerfen. H4 war nur im Assistenten konfiguriert und existiert in Google Ads weder als Kampagne noch als Entwurf (einziger offener Entwurf: „PMax | Rest | DE (Feed only)“, nicht angefasst). Es war also nichts zu löschen.
+
+| Kampagne | ID / Asset-Gruppe | Budget | Produkte | Finale URL | UTM |
+|---|---|---|---|---|---|
+| PMax \| Matratzenschutz \| DE | 24596735451 / 6781968578 („Matratzenschutz“) | 20 €/Tag | Produkttyp `auflage` (81 Einträge, Linie „Sleep & Protect“) | /collections/matratzenschutz | pmax-matratzenschutz |
+
+**Status: PAUSIERT.** Kopie von PMax Spannbettlaken, also gleiche Gebotsstrategie, Standort und Brand-Carve-Out.
+
+- **Texte:** 14 Überschriften, 5 lange Überschriften, 5 Textzeilen. Fakten aus Shopify: Molton 100 % Baumwolle bis 95 °C, wasserdichte Auflagen und Hüllen, Noppen-Schoner, Stecklaken, Topper-Auflage, Größen 70x140 bis 200x200. **Keine Herkunftsaussage**, weil „Made in Germany“ nur für einen Teil der Artikel gilt. Das wasserdichte Molton-Spannbetttuch ist Produkttyp `spannbetttuch` und läuft daher in PMax Spannbettlaken.
+- **Bilder (7):** Die Bilder aus dem Website-Scan der Kollektion tragen fast alle den Anhänger „Made in Germany“. Sie wurden deshalb nicht genommen.
+  - Der Shop hat für Matratzenschutz kein Querformat. Querformat 1200x628 und Quadrat 1200x1200 wurden aus der Raumszene der Molton-Auflage 0808315 (Bild 3) zugeschnitten. Der Hinweis „AI GENERATED“ des Originals bleibt im Bild.
+  - Dazu kommen 5 Bilder ohne Herkunftsanhänger aus der Asset-Bibliothek.
+  - Die Zuschnitte liegen dreifach in der Asset-Bibliothek (Upload-Fehler und Wiederholung), ungenutzte Kopien stören nicht.
+- **Anzeigeneffektivität „Schlecht“:** Das liegt an zu wenigen Bildern und am fehlenden Video. Vor dem Start bessere Bilder ohne Herkunftsanhänger ergänzen (z. B. Higgsfield-Szene).
+- **Suchthemen:** matratzenschutz, matratzenschoner, matratzenauflage, molton matratzenauflage, wasserdichte matratzenauflage, matratzenschutz 90x200 / 140x200 / 180x200, matratzenschutz topper, inkontinenzauflage, stecklaken, nässeschutz matratze.
+- **Überschneidung vor dem Start:** Die `auflage`-Artikel laufen heute in Shopping Rest DE. Beim Start dort den Produkttyp `auflage` ausschließen oder bewusst doppelt laufen lassen.
