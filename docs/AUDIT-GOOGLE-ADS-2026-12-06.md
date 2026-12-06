@@ -184,3 +184,25 @@ Angelegt als Kopie von PMax Biber, **pausiert**. Kampagnen-ID 24601539803, Asset
 3. Zusatzfeed: Biber-Flanell-Spannbettlaken auf Label `flanell`.
 
 **Nebenbefund:** Die Asset-Gruppe von PMax Biber enthält „beidseitig angeraut“ (1 langer Titel, 2 Beschreibungen). Laut Hausregel nur „angeraut“ verwenden.
+
+### Nachtrag Bilder PMax Flanell (06.12.)
+Die 20 Biber-Bilder sind entfernt. Neu sind 20 Flanell-Bilder per Website-Scan (Kollektion flanell-bettwaesche + Produktseite 0840500), darunter eine Raumszene als Querformat 1,91:1, beschnitten ohne KI-Erweiterung. Das Hochladen eigener Dateien per Skript lehnt Google Ads ab („Ein Fehler ist aufgetreten“). Weitere Querformate fehlen noch für die Bewertung „Sehr gut“. Die Kampagne ist weiterhin pausiert.
+
+## Suchbegriff-Lücken (Keyword-Planer DE, Ø Suchen/Monat, Anteil an möglichen Impressionen)
+
+| Begriff | Suchen/Monat | Unser Anteil | Ware im Shop | Einschätzung |
+|---|---|---|---|---|
+| bettwäsche 135x200 | 33.100 | 1 % | ja | größte Lücke, teuer (bis 1,57 €), eher über Shopping/Generic |
+| bettwäsche 155x220 | 27.100 | 2 % | ja | dto. |
+| spannbettlaken (+ Größen 180x200 9.900, 140x200 8.100, 200x200 6.600, 120x200 5.400) | 22.200 | <1–6 % | 13 Artikel | klare Lücke, H4-Shopping-Kampagne liegt fertig, unveröffentlicht |
+| biber bettwäsche | 18.100 | 32 % | ja | gut abgedeckt, Saison-Peak (+513 %) |
+| flanell bettwäsche | 12.100 | 12 % | ja | → PMax Flanell |
+| kinderbettwäsche 135x200 / kinderbettwäsche | 9.900 / 8.100 | 5 % / 3 % | 10 Artikel | Lücke |
+| weihnachtsbettwäsche | 8.100 | 7 % | 3 Artikel | saisonal bis 21.12. |
+| mako satin bettwäsche | 5.400 | 2 % | 18 Mako / 47 Satin | Lücke, nicht Winterthema |
+| winterbettwäsche | 4.400 | 12 % | ja (Biber/Flanell) | 1 von 8 Suchen; 7 Tage 475 Impr. über PMax Biber/Shopping Rest |
+| frottee bettwäsche | 4.400 | 10 % | 2 Artikel | klein |
+| jersey bettwäsche | 3.600 | 12 % | 9 Artikel | ok |
+| feinbiber bettwäsche | 2.400 | 42 % | ja | gut |
+
+Nicht empfohlen: bettlaken (0 Artikel), leinen bettwäsche (0 Artikel), Wettbewerbernamen (jysk, ikea, bassetti, müller).
