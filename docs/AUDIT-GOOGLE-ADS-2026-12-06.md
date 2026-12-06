@@ -205,4 +205,29 @@ Die 20 Biber-Bilder sind entfernt. Neu sind 20 Flanell-Bilder per Website-Scan (
 | jersey bettwäsche | 3.600 | 12 % | 9 Artikel | ok |
 | feinbiber bettwäsche | 2.400 | 42 % | ja | gut |
 
-Nicht empfohlen: bettlaken (0 Artikel), leinen bettwäsche (0 Artikel), Wettbewerbernamen (jysk, ikea, bassetti, müller).
+Nicht empfohlen: leinen bettwäsche (0 Artikel), Wettbewerbernamen (jysk, ikea, bassetti, müller).
+
+**Korrektur:** „bettlaken (0 Artikel)“ war falsch. Die Bettlaken heißen im Shop „Biber Betttuch“ (Kollektion `bettucher`, Produkttyp `Betttuch`, 0002820 und 0002710, 14 Varianten), die Titelsuche nach „Bettlaken“ hat sie nicht gefunden. bettlaken hat 18.100 Suchen/Monat bei <1 % Anteil; Größen: 180x200 5.400 (<1 %), 140x200 4.400 (4 %), 200x200 3.600 (2 %), 160x200 / 90x200 / 120x200 je 2.400 (3 / 4 / 8 %). Die Größen 90–200x200 sind fast immer Spannbettlaken-Suchen, unsere Betttücher gibt es nur in 150x250 und 220x270.
+
+## Umsetzung Bettlaken, Spannbettlaken, Kinderbettwäsche (06.12.)
+
+Drei Kopien von „PMax | Flanell | DE“ angelegt, alle **pausiert**. Asset-Optimierung, Standort DE/Präsenz, Brand-Carve-Out-Liste und Gebotsstrategie (Conversion-Wert maximieren) aus der Vorlage übernommen; „PMax Biber - Flanell raus“ hängt nur an PMax Biber.
+
+| Kampagne | ID / Asset-Gruppe | Budget | Produkte | Finale URL | UTM |
+|---|---|---|---|---|---|
+| PMax \| Spannbettlaken \| DE | 24601615181 / 6781953574 | 40 €/Tag | Produkttyp `spannbetttuch` (602 Einträge) | /collections/spannbettlaken | pmax-spannbettlaken |
+| PMax \| Bettlaken \| DE | 24607821082 / 6781961825 | 15 €/Tag | Produkttyp `betttuch` (14) | /collections/bettucher | pmax-bettlaken |
+| PMax \| Kinderbettwäsche \| DE | 24601001690 / 6781962035 | 25 €/Tag | 54 Artikel-IDs der Kollektion `kinderbettwasche` (1 Variante „nicht berechtigt“) | /collections/kinderbettwasche | pmax-kinder |
+
+Texte je 14 Überschriften, 5 lange Überschriften, 5 Textzeilen; Fakten aus Shopify geprüft (Rundumgummi, Größen 90x190 bis 200x220 und Kinder 60x120–70x140; Betttuch 100 % Baumwolle, Herkunft Deutschland bei beiden Artikeln; Kinder 100x135+40x60 und 135x200+80x80, Feinbiber/Flanell 100 % Baumwolle mit Reißverschluss). Herkunftsaussage nur in der Bettlaken-Kampagne. Bilder per Website-Scan der Kollektion bzw. Produktseite (Betttuch 2820, Melange-Flanell Kinder 840520), jeweils mit Querformat-Zuschnitt. Google meldet keine Richtlinienprobleme.
+
+Suchthemen:
+- Spannbettlaken: spannbettlaken, spannbettlaken 180x200 / 140x200 / 90x200, jersey spannbettlaken, spannbettlaken boxspringbett, spannbettlaken topper, biber spannbettlaken, frottee spannbettlaken, bettlaken 180x200
+- Bettlaken: bettlaken, betttuch, bettlaken ohne gummi, biber bettlaken, bettlaken 150x250, bettlaken 220x270, haustuch, bettlaken baumwolle, warmes bettlaken winter
+- Kinder: kinderbettwäsche, kinderbettwäsche 135x200 / 100x135, babybettwäsche, biber kinderbettwäsche, flanell kinderbettwäsche, kinderbettwäsche einhorn / jungen / mädchen, bettwäsche kinder winter
+
+**Vor dem Start klären (Überschneidungen):**
+1. Dieselben Produkte laufen heute auch in PMax Biber (Label `biber`: Feinbiber-Spannbettlaken, Biber-Betttücher, Feinbiber-Kinderbettwäsche), in Shopping Rest DE (alles ohne `biber`) und in PMax Flanell (Label `flanell`). Beim Start entweder die drei Bereiche in den alten Kampagnen ausschließen (Produkttyp `spannbetttuch`/`betttuch` bzw. die 54 IDs) oder bewusst doppelt laufen lassen.
+2. H4 „Shopping | Laken & Schutz | DE“ (Entwurf, unveröffentlicht) deckt Spannbettlaken ebenfalls ab: nur eine der beiden starten.
+3. Budget 80 €/Tag zusammen, umzuschichten statt obendrauf (Vorschlag: aus Shopping Rest DE 300 → 240 € beim Flanell-Start, weitere 80 € aus Shopping Rest, wenn Spannbettlaken/Betttuch/Kinder dort ausgeschlossen werden).
+
