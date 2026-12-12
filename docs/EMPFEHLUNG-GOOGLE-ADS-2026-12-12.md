@@ -94,3 +94,16 @@ Einschränkung: Rund 33 % aller Shopify-Bestellungen haben keine Journey. Die Sh
 - **22.12.:** Weihnachts-Abschlag.
 
 Alle Änderungen schaltet der Nutzer frei. Daten: Google-Ads-Kampagnentabelle (Chrome, 12.12.) und Shopify-Bestellungen mit `customerJourneySummary` (Skript im Scratchpad, angelehnt an `biberna_ads_autopilot/scripts/google_utm.py`).
+
+## 6. Umgesetzt am 12.12. (Entscheidung Nutzer)
+
+| Kampagne | vorher | neu |
+|---|---|---|
+| PMax \| Biber | 450 € | **400 €** |
+| PMax \| Flanell | 250 € | **175 €** |
+| Shopping \| Rest | 300 € | **200 €** |
+| PMAX ohne Shopping | 150 € | **110 €** |
+
+Summe der Tagesbudgets: 1.637 € → 1.327 €. In der Kampagnenliste nachgeprüft.
+Nicht umgesetzt (offen): Ausschlüsse in Shopping Rest, Generic +15 €, Shopping US pausieren, Entwurf löschen.
+Nächste Auswertung: 20.12. (gleiche Methode, Zeitraum ab 13.12.).
