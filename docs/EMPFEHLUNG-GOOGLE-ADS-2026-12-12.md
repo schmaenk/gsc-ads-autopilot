@@ -107,3 +107,15 @@ Alle Änderungen schaltet der Nutzer frei. Daten: Google-Ads-Kampagnentabelle (C
 Summe der Tagesbudgets: 1.637 € → 1.327 €. In der Kampagnenliste nachgeprüft.
 Nicht umgesetzt (offen): Ausschlüsse in Shopping Rest, Generic +15 €, Shopping US pausieren, Entwurf löschen.
 Nächste Auswertung: 20.12. (gleiche Methode, Zeitraum ab 13.12.).
+
+### Ausschlüsse Shopping Rest (12.12., umgesetzt)
+
+Produktgruppen-Baum „AG | Rest ohne Biber“:
+- custom_label_0 `biber` – ausgeschlossen (bisher schon)
+- custom_label_0 `flanell` – **ausgeschlossen** (läuft in PMax Flanell)
+- Alles andere → Produkttyp `auflage`, `betttuch`, `spannbetttuch` – **ausgeschlossen** (PMax Matratzenschutz / Bettlaken / Spannbettlaken)
+- Alles andere → Alles andere – Automatisch (bleibt aktiv)
+
+Kinderbettwäsche brauchte keinen eigenen Ausschluss: alle Kinder-Garnituren sind Feinbiber (Label biber) oder Melange-Flanell (Label flanell).
+Was in Shopping Rest übrig bleibt (Garnituren ohne Biber/Flanell, Kissenbezüge, Bademäntel, Wohndecken, Handtücher) hatte in den 7 Tagen 876 € Kosten bei 479 € Wert (ROAS 0,55). Auch der Rest ist schwach → am 20.12. eigens prüfen.
+Hinweis: Die Feinbiber-Kinderbettwäsche läuft weiterhin auch in PMax Biber (Label biber) – Überschneidung Kinder/Biber ist nicht aufgelöst.
